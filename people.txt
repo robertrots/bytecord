@@ -1,0 +1,9 @@
+# Bytecord people
+#
+# One person per line: their Discord ID, then what they have:  owner  manager  verified
+# A shared Larp can be changed with  username=name  created=2020-01-31  badges=nitro-ruby  larp=off
+# where - means their real one. Anything after a # is a note. This page is public.
+
+318219789174702080 owner verified
+1557330187723739277 manager
+1522008402174148879 verified
